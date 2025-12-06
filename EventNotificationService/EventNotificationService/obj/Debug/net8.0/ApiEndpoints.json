@@ -1,0 +1,78 @@
+[
+  {
+    "ContainingType": "EventNotificationService.Controllers.EventsController",
+    "Method": "CreateEvent",
+    "RelativePath": "api/Events",
+    "HttpMethod": "POST",
+    "IsController": true,
+    "Order": 0,
+    "Parameters": [
+      {
+        "Name": "newEvent",
+        "Type": "EventNotificationService.Data.Entities.Event",
+        "IsRequired": true
+      }
+    ],
+    "ReturnTypes": []
+  },
+  {
+    "ContainingType": "EventNotificationService.Controllers.EventsController",
+    "Method": "GetAllEvents",
+    "RelativePath": "api/Events",
+    "HttpMethod": "GET",
+    "IsController": true,
+    "Order": 0,
+    "Parameters": [],
+    "ReturnTypes": []
+  },
+  {
+    "ContainingType": "EventNotificationService.Controllers.EventsController",
+    "Method": "GetTodaysEvents",
+    "RelativePath": "api/Events/today",
+    "HttpMethod": "GET",
+    "IsController": true,
+    "Order": 0,
+    "Parameters": [],
+    "ReturnTypes": []
+  },
+  {
+    "ContainingType": "EventNotificationService.Controllers.TestDataController",
+    "Method": "AddSampleEvents",
+    "RelativePath": "api/TestData/add-sample-events",
+    "HttpMethod": "POST",
+    "IsController": true,
+    "Order": 0,
+    "Parameters": [],
+    "ReturnTypes": []
+  },
+  {
+    "ContainingType": "EventNotificationService.Controllers.TestDataController",
+    "Method": "ClearEvents",
+    "RelativePath": "api/TestData/clear-events",
+    "HttpMethod": "POST",
+    "IsController": true,
+    "Order": 0,
+    "Parameters": [],
+    "ReturnTypes": []
+  },
+  {
+    "ContainingType": "EventNotificationService.Controllers.TestDataController",
+    "Method": "ListEvents",
+    "RelativePath": "api/TestData/list-events",
+    "HttpMethod": "GET",
+    "IsController": true,
+    "Order": 0,
+    "Parameters": [],
+    "ReturnTypes": []
+  },
+  {
+    "ContainingType": "EventNotificationService.Controllers.TestDataController",
+    "Method": "TriggerNotifications",
+    "RelativePath": "api/TestData/trigger-notifications",
+    "HttpMethod": "POST",
+    "IsController": true,
+    "Order": 0,
+    "Parameters": [],
+    "ReturnTypes": []
+  }
+]
